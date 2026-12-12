@@ -33,6 +33,7 @@ ollama pull qwen3
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r 01-agent-fundamentals/requirements.txt
+pip install -r 02-tool-calling/requirements.txt  # for the Part 2 Ollama agent
 python 01-agent-fundamentals/customer_support_agent.py
 
 # Part 2 deterministic tests (no model required)
