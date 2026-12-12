@@ -1,0 +1,22 @@
+name: Part 2 tool-calling tests
+
+on:
+  push:
+    paths:
+      - "02-tool-calling/**"
+      - ".github/workflows/part2-tests.yml"
+  pull_request:
+    paths:
+      - "02-tool-calling/**"
+      - ".github/workflows/part2-tests.yml"
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run model-free tool-layer tests
+        run: python -m unittest discover -s 02-tool-calling -v
