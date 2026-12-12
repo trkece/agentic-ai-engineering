@@ -9,7 +9,7 @@ The material is intended for AI/ML engineers, software engineers, data scientist
 | Part | Topic | Status |
 |---|---|---|
 | 01 | Agent fundamentals: concepts, architecture, and your first agent | Available |
-| 02 | Tool calling and function execution: APIs, databases, and enterprise systems | Planned |
+| 02 | Tool calling and function execution: APIs, databases, and enterprise systems | Available |
 | 03 | State, context engineering, and memory | Planned |
 | 04 | Planning, workflows, and multi-agent orchestration | Planned |
 | 05 | Retrieval, knowledge graphs, and enterprise context | Planned |
@@ -18,10 +18,10 @@ The material is intended for AI/ML engineers, software engineers, data scientist
 
 ## Start here
 
-1. Read [Part 1 — Agent Fundamentals](articles/01-agent-fundamentals.md).
-2. Follow the [practical companion: Build Your First Local AI Agent](articles/01-local-agent-hands-on.md).
-3. Run the [customer-support agent example](01-agent-fundamentals/).
-4. Work through the [exercises](01-agent-fundamentals/exercises.md).
+1. Read [Part 1 — Agent Fundamentals](articles/01-agent-fundamentals.md).\n2. Read [Part 2 — Tool Calling and Function Execution](02-tool-calling/article.md) and follow its [hands-on lab](02-tool-calling/README.md).
+3. Follow the [practical companion: Build Your First Local AI Agent](articles/01-local-agent-hands-on.md).
+4. Run the [customer-support agent example](01-agent-fundamentals/).
+5. Work through the [Part 1 exercises](01-agent-fundamentals/exercises.md) and [Part 2 exercises](02-tool-calling/exercises.md).
 
 ## Quick start
 
@@ -32,7 +32,7 @@ ollama pull qwen3
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r 01-agent-fundamentals/requirements.txt
-python 01-agent-fundamentals/customer_support_agent.py
+python 01-agent-fundamentals/customer_support_agent.py\n\n# Part 2 deterministic tests (no model required)\npython -m unittest discover -s 02-tool-calling -v
 ```
 
 The example uses fictional, in-memory records and read-only tools. It does not connect to a real CRM, payment platform, or customer database. Model behavior and tool selection can vary between runs.
@@ -63,7 +63,7 @@ The CLI accepts multi-line requests. Paste your full prompt, then type `END` on 
 
 ```text
 articles/                         Long-form learning articles
-01-agent-fundamentals/             Part 1 runnable example and exercises
+01-agent-fundamentals/             Part 1 runnable example and exercises\n02-tool-calling/                   Part 2 article, runnable agent, tool layer, tests, and exercises
 ```
 
 ## Contributing
